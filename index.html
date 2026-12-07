@@ -17,29 +17,41 @@
       <img src="me.jpg" alt="Mohiraxon Murodxonova">
       <div>
         <p>Group: TRM-01:24 · Data Analyst at San Travel. Passionate about data, reading books, and building websites.</p>
-        <a class="btn" href="mailto:mohiraxon@example.com">Contact me</a>
+        <a class="btn" href="#contact">Contact me</a>
       </div>
     </section>
 
     <section id="projects">
       <h2>Projects &amp; Hobbies</h2>
-      <div class="cards">
-        <article class="card">
-          <img src="project1.svg" alt="Data analytics dashboard illustration">
-          <h3>San Travel — Data Analyst</h3>
-          <p>Working with travel data, creating reports, and finding useful insights for better decisions.</p>
-        </article>
-        <article class="card">
-          <img src="project2.svg" alt="Book reading and certificate illustration">
-          <h3>Reading &amp; Republic Certificate</h3>
-          <p>Love reading books and earned a Republic-level certificate for my achievements.</p>
-        </article>
-        <article class="card">
-          <img src="project3.svg" alt="Personal portfolio website preview">
-          <h3>My First Website</h3>
-          <p>Built this responsive personal page using semantic HTML, CSS Grid, and dark mode.</p>
-        </article>
+
+      <div class="controls">
+        <div class="filters">
+          <button data-tag="all" class="active">All</button>
+          <button data-tag="work">Work</button>
+          <button data-tag="study">Study</button>
+          <button data-tag="hobby">Hobby</button>
+          <button data-tag="web">Web</button>
+        </div>
+        <input id="search" type="search" placeholder="Search projects...">
       </div>
+
+      <p id="count"></p>
+      <div class="cards"></div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact me</h2>
+      <form id="contact-form" method="POST" action="https://formspree.io/f/mpprzvwl">
+        <label for="email">Your email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" maxlength="500" required></textarea>
+        <span id="char-count">0 / 500</span>
+
+        <button type="submit" class="btn">Send</button>
+        <p id="form-note" aria-live="polite"></p>
+      </form>
     </section>
   </main>
 
